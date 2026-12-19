@@ -1,0 +1,2 @@
+# Optional but recommended: EXIF date/GPS, dimensions, thumbnails, quality scoring.
+Pillow>=10.0
